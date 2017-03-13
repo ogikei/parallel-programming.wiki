@@ -35,5 +35,5 @@ res6: Boolean = true
 bodyをfork.insertの引数として渡す。
 
 ```scala
-bodies foreach fork.insert
+scala> bodies foreach fork.insert
 ```
