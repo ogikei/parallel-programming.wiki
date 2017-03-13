@@ -8,3 +8,15 @@
 scala> List('a,'b,'c).indices
 res0: scala.collection.immutable.Range = Range(0, 1, 2)
 ```
+
+### foldLeft
+
+_を使って簡略化することも可能。
+
+```scala
+scala> val testList = List(1, 2, 3, 4)
+testList: List[Int] = List(1, 2, 3, 4)
+
+scala> testList.foldLeft(0)(_ + _)
+res3: Int = 10
+```
