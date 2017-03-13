@@ -29,3 +29,11 @@ res3: Int = 10
 scala> List(1, 2, 3).exists(n => n % 2 == 0)
 res6: Boolean = true
 ```
+
+### foreach
+
+bodyをfork.insertの引数として渡す。
+
+```scala
+bodies foreach fork.insert
+```
