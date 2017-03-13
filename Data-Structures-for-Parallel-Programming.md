@@ -20,3 +20,12 @@ testList: List[Int] = List(1, 2, 3, 4)
 scala> testList.foldLeft(0)(_ + _)
 res3: Int = 10
 ```
+
+### exists
+
+1つでも条件pを満たす要素があるとき、true。
+
+```scala
+scala> List(1, 2, 3).exists(n => n % 2 == 0)
+res6: Boolean = true
+```
